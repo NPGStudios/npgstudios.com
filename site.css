@@ -307,3 +307,82 @@ footer.site .legal { grid-column: 1 / -1; border-top: 1px solid rgb(255 255 255 
 .placeholder p + p { margin-top: 0.8rem; }
 
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+
+/* ---------- Review Desk (a service page: no screenshots, a sample reply instead) ---------- */
+
+.p-reviews {
+  --product: #0f6b5c;
+  --product-deep: #0b4f44;
+  --product-soft: #e3f3ef;
+  --product-accent: #eaac37;
+}
+@media (prefers-color-scheme: dark) {
+  .p-reviews { --product: #6fd3bd; --product-soft: #12342f; }
+}
+.p-reviews .hero-product { background: linear-gradient(160deg, #14876f, #0b4f44 70%); }
+.p-reviews .hero-product .lede { color: #d9f1eb; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.6rem; }
+.button {
+  display: inline-block;
+  padding: 0.75rem 1.3rem;
+  border-radius: 999px;
+  background: var(--product-accent, var(--flame));
+  color: #1d1b10;
+  font: 700 1rem var(--display);
+  text-decoration: none;
+}
+.button:hover { filter: brightness(1.06); }
+.button.ghost { background: transparent; color: #ffffff; box-shadow: inset 0 0 0 2px rgb(255 255 255 / 0.7); }
+.hero-product .local { margin-top: 1rem; color: #bfe6dc; font-size: 0.95rem; }
+
+.reply-card {
+  margin: 0;
+  justify-self: center;
+  width: min(100%, 26rem);
+  padding: 1.4rem;
+  border-radius: 18px;
+  background: #ffffff;
+  color: #1c1e45;
+  box-shadow: 0 30px 60px rgb(4 30 26 / 0.4);
+}
+.reply-card .stars { color: #d9961c; letter-spacing: 0.12em; font-size: 1.1rem; }
+.reply-card blockquote { margin: 0.4rem 0 0; font-size: 0.98rem; }
+.reply-card cite { display: block; margin-top: 0.4rem; font-style: normal; font-weight: 600; color: #595c7c; }
+.reply-card .reply { margin-top: 1rem; padding: 0.9rem 1rem; border-radius: 12px; background: #e3f3ef; border-left: 3px solid #0f6b5c; font-size: 0.98rem; }
+.reply-card .label { font: 700 0.85rem var(--display); color: #0f6b5c; margin-bottom: 0.3rem; }
+.reply-card figcaption { margin-top: 0.8rem; font-size: 0.8rem; color: #595c7c; }
+
+.steps { list-style: none; counter-reset: step; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1.2rem; }
+.steps li { counter-increment: step; padding: 1.3rem; border: 1px solid var(--line); border-radius: 16px; }
+.steps li::before {
+  content: counter(step);
+  display: grid;
+  place-items: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  margin-bottom: 0.8rem;
+  border-radius: 50%;
+  background: var(--product);
+  color: var(--bg);
+  font: 800 1rem var(--display);
+}
+.steps p { color: var(--muted); margin-top: 0.5rem; }
+
+.two-lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); gap: 1rem 3rem; }
+.two-lists h2 { margin-bottom: 1rem; }
+.two-lists .also { columns: 1; }
+
+.plans { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1.2rem; }
+.plan { padding: 1.4rem; border: 1px solid var(--line); border-radius: 16px; }
+.plan.featured { border: 2px solid var(--product); background: var(--product-soft); }
+.plan .tag { display: inline-block; margin-bottom: 0.6rem; padding: 0.15rem 0.65rem; border-radius: 999px; background: var(--product); color: var(--bg); font: 700 0.8rem var(--display); }
+.plan .price { margin-top: 0.4rem; font: 800 2.2rem var(--display); color: var(--product); }
+.plan .price span { font-size: 1rem; font-weight: 700; color: var(--muted); }
+.plan p:last-child { color: var(--muted); margin-top: 0.4rem; }
+
+.panel.cta .button { margin-top: 0.4rem; }
+.panel .note { margin-top: 1rem; }
+
+.faq { margin: 0; display: grid; gap: 1.1rem; max-width: 46rem; }
+.faq dt { font: 700 1.05rem var(--display); color: var(--text); }
+.faq dd { margin: 0.3rem 0 0; color: var(--muted); }
