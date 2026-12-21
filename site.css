@@ -386,3 +386,9 @@ footer.site .legal { grid-column: 1 / -1; border-top: 1px solid rgb(255 255 255 
 .faq { margin: 0; display: grid; gap: 1.1rem; max-width: 46rem; }
 .faq dt { font: 700 1.05rem var(--display); color: var(--text); }
 .faq dd { margin: 0.3rem 0 0; color: var(--muted); }
+.plans.tiers { grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); align-items: start; }
+.plan .then { color: var(--muted); font-size: 0.92rem; margin-top: 0.1rem; }
+.plan .includes { margin: 0.9rem 0 0; padding-left: 1.1rem; display: grid; gap: 0.45rem; color: var(--muted); font-size: 0.95rem; }
+.plan .includes strong { color: var(--text); }
+.extras { margin: 1.4rem 0 0; padding-left: 1.1rem; display: grid; gap: 0.4rem; color: var(--muted); max-width: 52rem; }
+.extras strong { color: var(--text); }
